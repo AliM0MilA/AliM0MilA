@@ -19,7 +19,6 @@
 - 💼 Previously worked at Mobocollege (a subsidiary of Mobonews) as a front-end developer (2022–2024)
 - 🛒 Currently building an online store at [Gunnen.ir](https://gunnen.ir) with WordPress
 - 📍 Tehran, Iran
-- 🎥 [My practice work on Aparat](https://www.aparat.com/Resume)
 
 ---
 
@@ -70,4 +69,4 @@
 
 ---
 
-<p align="center">Thanks for stopping by 🙏</p>
+<p align="center">Thanks for your attention 🙏</p>
